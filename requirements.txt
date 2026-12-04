@@ -1,0 +1,6 @@
+pymupdf>=1.26
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+fonttools>=4.50
+numpy>=1.24
